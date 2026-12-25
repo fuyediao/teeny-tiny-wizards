@@ -2,6 +2,7 @@
 
 ## Website
 
+- Link the Linux installer from the latest release and mark Steam as coming soon in all ten languages.
 - Publish the prebuilt website from `frontend/dist` so Vercel serves the same files as the release repository.
 - Remove the contributing guide and code of conduct from this distribution repository.
 
