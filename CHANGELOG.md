@@ -2,6 +2,7 @@
 
 ## Website
 
+- Include a description and keywords for each page in the HTML and update them when visitors switch languages.
 - Let visitors know they can join the public beta for macOS and iOS on TestFlight in all ten website languages.
 - Show the new 3D wizard on the home page and keep the wizard on the broom when visitors skip past islands.
 - Link the Linux installer from the latest release and mark Steam as coming soon in all ten languages.
