@@ -2,6 +2,7 @@
 
 ## Website
 
+- Show the new 3D wizard on the home page and keep the wizard on the broom when visitors skip past islands.
 - Link the Linux installer from the latest release and mark Steam as coming soon in all ten languages.
 - Publish the prebuilt website from `frontend/dist` so Vercel serves the same files as the release repository.
 - Remove the contributing guide and code of conduct from this distribution repository.
