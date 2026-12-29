@@ -2,6 +2,7 @@
 
 ## Website
 
+- 2026-12-29. Use English for Singapore and Simplified Chinese for Malaysia on unprefixed links, and publish the corresponding regional alternates for search engines.
 - Add Hong Kong Traditional Chinese alongside the Taiwan translation. Use `/hk/`, `/tw/` and `/cn/` to share the three Chinese editions.
 - Publish all nine pages in eleven website locales. Language links preserve the current page, and older links follow the last manual selection or the browser's preferred language.
 - Include translated page content, canonical links and language alternatives in the HTML and list every localized page in the sitemap.
